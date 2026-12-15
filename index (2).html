@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Self-Healing Sis | Astrology &amp; Energetic Coaching</title>
+<meta name="claude:search" content="A one-page website redesign for a coaching practice offering astrology readings, energetic blueprints and coaching. Visitors read about the coach, compare offerings and prices in expandable cards, browse FAQs and send an inquiry. Sage green, gold and cream with an elegant serif, like a boutique wellness studio site.">
+<meta name="description" content="Explore personalized astrology readings, energetic blueprints and transformative coaching with Coach Jasmine. Supporting youth, parents, individuals and entrepreneurs.">
+<meta property="og:title" content="The Self-Healing Sis | Astrology &amp; Energetic Coaching">
+<meta property="og:description" content="Explore personalized astrology readings, energetic blueprints and transformative coaching with Coach Jasmine. Supporting youth, parents, individuals and entrepreneurs.">
+<meta property="og:image" content="circle-logo.png">
+<link rel="icon" href="circle-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Existing brand tokens kept from the live site — message refreshed, identity unchanged */
+:root{color-scheme:light dark;
+--sage:#7A9A8E;--sage-d:#5C7A6E;--sage-l:#a3c4b5;--gold:#C8A84E;--gold-d:#a8893a;--gold-l:#e0ca7e;--blush:#D4A99A;
+--bg:light-dark(#FAF6F0,#151b19);--bg2:light-dark(#f0e8da,#1d2522);--card:light-dark(#ffffff,#222c29);--ink:light-dark(#2C2C2C,#ece6dc);--soft:light-dark(#5a5a5a,#b9b2a7);--line:light-dark(#e6dccb,#33403b);--band:light-dark(#5C7A6E,#22312c);
+--hf:'Cormorant Garamond',Georgia,serif;--bf:'Nunito Sans','Helvetica Neue',sans-serif;--r:12px;--rl:24px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--bf);overflow-x:clip}
+h1,h2,h3{font-family:var(--hf);font-weight:500;line-height:1.08;margin:0 0 .5em}
+h2{font-size:clamp(34px,5vw,50px)}h3{font-size:clamp(24px,3vw,30px)}
+p{margin:0 0 1em}a{color:inherit}img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}.narrow{max-width:760px}
+section{padding:clamp(64px,9vw,112px) 0}
+.kick{font-family:var(--hf);color:var(--gold-d);letter-spacing:.18em;font-size:15px;margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 26px;border-radius:999px;font:700 15px var(--bf);text-decoration:none;border:2px solid var(--gold);background:var(--gold);color:#1a1a1a;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--gold-d);border-color:var(--gold-d)}.btn.ghost{background:transparent;color:inherit}.btn.ghost:hover{background:rgba(200,168,78,.15)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+summary{cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<style>
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 22px var(--hf)}
+.brand img{height:44px;width:auto;border-radius:6px}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;font-weight:600}
+.nav ul a{text-decoration:none;padding:8px 0}.nav ul a:hover{color:var(--gold-d)}
+.menu{display:none;background:none;border:0;width:44px;height:44px;color:inherit;font-size:24px;cursor:pointer}
+@media(max-width:860px){.menu{display:block}.nav ul{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px 16px}.nav ul.open{display:flex}.nav ul a{display:block;padding:12px 0}.nav .btn{display:none}}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="The Self-Healing Sis — home">
+      <img src="banner-logo.png" alt="The Self-Healing Sis" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'The Self-Healing Sis'}))">
+    </a>
+    <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navList">☰</button>
+    <ul id="navList">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#approach">My Approach</a></li>
+      <li><a href="#offerings">Offerings</a></li>
+      <li><a href="#connect">Connect</a></li>
+    </ul>
+    <a class="btn" href="#connect">Inquire</a>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<style>
+.hero{position:relative;padding:0;background:radial-gradient(ellipse at 75% 20%,#8fb0a3 0%,transparent 55%),radial-gradient(ellipse at 10% 90%,#4f6c61 0%,transparent 60%),var(--sage-d);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 96% 8%,rgba(224,202,126,.22) 0 140px,transparent 141px),radial-gradient(circle at 12% 25%,rgba(255,255,255,.06) 0 90px,transparent 91px);pointer-events:none}
+.hero>.wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;min-height:min(86vh,760px);padding-block:72px}
+.hero .kick{color:var(--gold-l)}
+.hero h1{font-size:clamp(46px,7.5vw,84px);font-weight:400;margin-bottom:22px}
+.hero h1 em{color:var(--gold-l)}
+.hero .lede{font-size:clamp(17px,2vw,20px);max-width:34em;opacity:.95}
+.hero .sub{font-family:var(--hf);font-style:italic;font-size:22px;color:var(--gold-l);margin-bottom:28px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}.hero .btn.ghost{color:#fff;border-color:var(--gold-l)}
+.orb{justify-self:center;width:min(380px,80vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,rgba(255,255,255,.16),rgba(255,255,255,.03) 70%);box-shadow:0 0 0 18px rgba(255,255,255,.05),0 0 0 40px rgba(255,255,255,.03)}
+.orb img{width:72%;border-radius:50%}
+.orb:empty::after{content:"The Self-Healing Sis";font:italic 500 32px/1.1 var(--hf);color:var(--gold-l);text-align:center;max-width:7em}
+.notice{position:relative;background:rgba(0,0,0,.18);border-top:1px solid rgba(255,255,255,.15)}
+.notice .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-block:18px;font-size:15px}
+.notice p{margin:0;max-width:62em}.notice a{color:var(--gold-l);font-weight:700;white-space:nowrap}
+@media(max-width:860px){.hero>.wrap{grid-template-columns:1fr;text-align:center;min-height:0}.hero .lede{margin-inline:auto}.hero .ctas{justify-content:center}.orb{grid-row:1;width:200px}}
+</style>
+<section class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <div class="kick">AWARENESS · ALIGNMENT · EVOLUTION</div>
+      <h1>Know Yourself.<br>Honor Yourself.<br><em>Master Yourself.</em></h1>
+      <p class="lede">Discover your unique nature, recognize your potential and navigate life with greater clarity, confidence and intention.</p>
+      <p class="sub">Personalized astrology, energetic insights and transformative coaching with Coach Jasmine.</p>
+      <div class="ctas">
+        <a class="btn" href="#offerings">Explore My Offerings</a>
+        <a class="btn ghost" href="#approach">Discover My Approach</a>
+      </div>
+    </div>
+    <div class="orb"><img src="circle-logo.png" alt="The Self-Healing Sis logo" onerror="this.remove()"></div>
+  </div>
+  <div class="notice" role="note">
+    <div class="wrap">
+      <p>As I transition back from maternity leave, I am intentionally maintaining limited availability for private sessions and coaching experiences. If you're interested in working together, explore my offerings and connect with me directly.</p>
+      <a href="#connect">Inquire About Availability →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PHILOSOPHY ============ -->
+<style>
+.phil .intro{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start;margin-bottom:56px}
+.phil .intro p{color:var(--soft)}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pillar{background:var(--card);border:1px solid var(--line);border-radius:var(--rl);padding:30px 28px}
+.pillar .sym{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:rgba(122,154,142,.15);color:var(--sage-d);font-size:22px;margin-bottom:16px}
+.pillar h3{margin-bottom:4px}.pillar .tag{font-family:var(--hf);font-style:italic;color:var(--gold-d);font-size:20px;margin-bottom:12px}
+.pillar p{color:var(--soft);margin:0}
+.phil .close{text-align:center;font-family:var(--hf);font-size:clamp(22px,3vw,28px);margin:44px auto 0;max-width:30em}
+@media(max-width:860px){.phil .intro,.pillars{grid-template-columns:1fr}.phil .intro{gap:8px}}
+</style>
+<section class="phil" id="philosophy">
+  <div class="wrap">
+    <div class="intro">
+      <div>
+        <div class="kick">THE PHILOSOPHY</div>
+        <h2>Transformation Begins Within</h2>
+      </div>
+      <div>
+        <p>Understanding who you are is only the beginning of what's possible. Throughout life, we develop beliefs about who we are, what we're capable of and who we're supposed to become. Some support our growth; others disconnect us from our authentic nature.</p>
+        <p>At The Self-Healing Sis, I help you explore your gifts and patterns, cultivate self-trust and develop practical tools to navigate the areas of life that matter most to you. Whether you're discovering your identity, building confidence, navigating change or exploring your purpose, your journey is uniquely yours.</p>
+      </div>
+    </div>
+    <h3 style="text-align:center;margin-bottom:28px">From Self-Discovery to Self-Mastery</h3>
+    <div class="pillars">
+      <article class="pillar"><div class="sym" aria-hidden="true">☾</div><h3>Awareness</h3><div class="tag">Know Yourself</div><p>Develop a deeper understanding of your nature, strengths, needs, patterns and potential. Become curious about what shapes your experiences.</p></article>
+      <article class="pillar"><div class="sym" aria-hidden="true">✿</div><h3>Alignment</h3><div class="tag">Honor Yourself</div><p>Cultivate self-acceptance, self-trust and personal agency. Make choices and build practices that honor your individuality and values.</p></article>
+      <article class="pillar"><div class="sym" aria-hidden="true">★</div><h3>Evolution</h3><div class="tag">Master Yourself</div><p>Transform understanding into intentional action. Shift limiting patterns, develop practical skills and embody your growth.</p></article>
+    </div>
+    <p class="close">These are interconnected practices, not a linear path toward perfection. Self-discovery is the beginning. Self-mastery is the journey.</p>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<style>
+.about{background:var(--bg2)}
+.about .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+.portrait{border-radius:var(--rl);overflow:hidden;background:#d8bfa3;aspect-ratio:4/5;position:sticky;top:96px}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.portrait:empty{display:grid;place-items:center}.portrait:empty::after{content:"Jasmine's portrait";font:italic 24px var(--hf);color:var(--sage-d)}
+.role{font-weight:700;color:var(--sage-d);font-size:15px;margin-bottom:20px}
+:root[data-theme=dark] .role{color:var(--sage-l)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0}
+.stat{border-top:2px solid var(--gold);padding-top:12px}
+.stat b{display:block;font:500 clamp(24px,3vw,32px)/1.1 var(--hf)}.stat span{font-size:14px;color:var(--soft)}
+.acc{border:1px solid var(--line);border-radius:var(--r);background:var(--card);margin-top:14px}
+.acc>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;min-height:56px;font-weight:700}
+.acc>summary::-webkit-details-marker{display:none}
+.acc>summary::after{content:"+";font:400 26px var(--hf);color:var(--gold-d);transition:.2s}
+.acc[open]>summary::after{transform:rotate(45deg)}
+.acc .body{padding:4px 22px 22px}
+.story h3{font-size:26px;margin-top:22px}.story h3:first-child{margin-top:4px}
+.story .sign{font-family:var(--hf);font-style:italic;font-size:24px;color:var(--gold-d)}
+.train{width:100%;border-collapse:collapse;font-size:15px}
+.train th,.train td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.train th{font-size:13px;color:var(--soft);font-weight:700}
+@media(max-width:860px){.about .grid{grid-template-columns:1fr;gap:32px}.portrait{position:static;max-width:380px;margin-inline:auto;width:100%}.stats{grid-template-columns:1fr}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:700;color:var(--soft)}}
+</style>
+<section class="about" id="about">
+  <div class="wrap grid">
+    <div class="portrait"><img src="jasmine-portrait.jpg" alt="Coach Jasmine smiling in a white blazer" width="900" height="1301" loading="lazy" onerror="this.remove()"></div>
+    <div>
+      <div class="kick">MEET COACH JASMINE</div>
+      <h2>Hey, I'm Jasmine.</h2>
+      <div class="role">Energetic &amp; Astrological Coach · Founder of The Self-Healing Sis · Co-Founder of Whole New Athlete</div>
+      <p>I'm a certified coach, astrologer, mother and lifelong student with a deep passion for understanding human nature and supporting intentional personal development.</p>
+      <p>My work is rooted in my own journey of moving from external achievement and validation toward greater self-understanding, authenticity and inner fulfillment. I know what it feels like to be misunderstood, to question your worth and to search outside of yourself for answers.</p>
+      <p>Through nearly a decade of energetic study, formal coaching education and experience supporting hundreds of clients, I bring together astrology, Human Design, numerology, holistic wellness and transformative coaching practices to support meaningful, sustainable growth.</p>
+      <p>My role isn't to tell you who you are or who you're supposed to become. It's to help you recognize your own wisdom and develop the tools to navigate your journey with intention. I believe in walking alongside you, not above you.</p>
+
+      <div class="stats">
+        <div class="stat"><b>Nearly a decade</b><span>of energetic study</span></div>
+        <div class="stat"><b>Since 2020</b><span>certified coach</span></div>
+        <div class="stat"><b>Hundreds</b><span>of clients supported</span></div>
+      </div>
+
+      <details class="acc story">
+        <summary>Read My Full Story</summary>
+        <div class="body">
+          <h3>Learning to Be, Not Just Do</h3>
+          <p>My work is deeply personal. For much of my life, I knew how to achieve, but I didn't necessarily know how to be. From the outside, I was accomplishing things, meeting expectations and moving forward. Internally, I struggled with anxiety, depression and a persistent sense of unfulfillment. Despite everything I was achieving, I often felt as though something was wrong with me.</p>
+          <p>I looked outside of myself for validation, direction and answers. I placed more trust in external authority than in my own inner wisdom. I lived in my mind more than my heart, operated from fear more than love and became so accustomed to doing that I hadn't fully explored what it meant to simply be.</p>
+          <h3>Discovering a Different Way to Understand Myself</h3>
+          <p>Growing up, I loved reading horoscopes in magazines. All I knew was that I was an Aquarius, but one description always resonated with me: Aquarians were often misunderstood.</p>
+          <p>Years later, during a holiday weekend, I stumbled across numerology on YouTube. I stayed up all night calculating numbers and creating profiles for practically everyone whose birthday I knew. That curiosity led me into the vast world of astrology, where I discovered we are so much more than our Sun sign. After my first comprehensive reading, there was no turning back.</p>
+          <p>Astrology, numerology and, later, Human Design offered new perspectives for exploring my experiences, recognizing my gifts, questioning limiting beliefs and developing a more compassionate understanding of myself. Rather than constantly asking what was wrong with me, I began asking what I could learn about myself.</p>
+          <h3>A Loss That Deepened My Purpose</h3>
+          <p>In 2018, just as I was beginning my own journey of self-discovery, my baby sister died by suicide. She was ten years younger than me, a deeply sensitive soul who also knew what it meant to feel misunderstood. She looked up to me, and I saw her pursuing some of the same markers of achievement I had spent years pursuing myself. Yet I knew firsthand that external success did not necessarily translate into internal fulfillment.</p>
+          <p>After losing her, I wished I could have shared more of what I was learning and brought a little more light to the path she was walking. I understood what it felt like to feel alone, not know where to turn and struggle to see possibilities. While I couldn't change the past, I committed to using my knowledge, experiences and gifts to help others find greater understanding, possibility and hope. If I could, I wanted to help save lives. That commitment remains at the heart of my work.</p>
+          <h3>The Birth of The Self-Healing Sis</h3>
+          <p>In March 2020, I graduated from the Institute for Integrative Nutrition as an Integrative Nutrition Health Coach. Its curriculum invited me to explore the relationship between our internal and external worlds and the many dimensions of our well-being. The Self-Healing Sis was born from my belief in our capacity to heal, grow and thrive. I initially focused on coaching women and later integrated astrology into my practice.</p>
+          <p><strong>Self</strong> represents awareness, individuality and agency. <strong>Healing</strong> represents transformation, restoration and growth. <strong>Sis</strong> represents interconnectedness: we are all related, and wisdom can be shared without hierarchy. I believe in walking alongside you, not above you.</p>
+          <h3>What If We Understood Ourselves Earlier?</h3>
+          <p>Growing up, I was often misunderstood. Too much energy. Too loud. Too curious. Too much. I know what it feels like to have aspects of your natural expression treated as things to correct rather than understand.</p>
+          <p>What if we learned to understand ourselves before we learned to question ourselves? Years ago, I shared my desire to help parents parent more intentionally and support children who were often misunderstood. That vision contributed to my journey as co-founder of Whole New Athlete, where I support young athletes in developing confidence, self-awareness and tools for life beyond sport. My business partner still incorporates the lunar practices, gratitude and inner-child work I introduced him to years ago.</p>
+          <p>Becoming a mother is deepening that commitment. I am still early in motherhood, but I feel an even greater desire to embody who I am here to be and show up as the mother my daughter deserves. I want to guide her in understanding who she is before she feels the need to adjust herself to the world; to create space for the world to receive her as she is. Motherhood is also deepening my respect for parents and the complexity of nurturing another human being.</p>
+          <h3>From Knowledge to Embodiment</h3>
+          <p>Today, alignment means checking in with myself before seeking external guidance, following my joy, challenging limiting beliefs and maintaining a spiritual practice that grounds me. My relationship with a higher power is foundational to my life, and I welcome and respect the diverse beliefs of those I work with.</p>
+          <p>It means recognizing both my gifts and my challenges, building systems that support my goals, honoring rest, allowing change and knowing my value beyond achievement. My professional experience in coaching, leadership, community engagement and institutional systems transformation reinforces my belief in individual and collective well-being.</p>
+          <p>Self-mastery does not mean every day is easy. Life moves in cycles. We grow, grieve, adapt and return to the tools that help us find our footing. Transformation is not simply acquiring knowledge: it is learning, applying, aligning and embodying what we understand. I'm still walking that journey myself. It would be a privilege to walk alongside you.</p>
+          <p class="sign">With JOY, Jasmine</p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPROACH ============ -->
+<style>
+.appr .head{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-bottom:44px}
+.appr .head p{color:var(--soft)}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tool{border-radius:var(--rl);padding:26px;background:var(--card);border:1px solid var(--line)}
+.tool.lead{background:var(--sage-d);color:#fff;border-color:transparent}
+.tool h3{font-size:26px;margin-bottom:6px}.tool p{margin:0;font-size:16px;color:var(--soft)}.tool.lead p{color:#e9f0ed}
+.tool .n{font-size:13px;font-weight:700;color:var(--gold-d);margin-bottom:10px}.tool.lead .n{color:var(--gold-l)}
+.motto{margin-top:40px;text-align:center;font:italic 500 clamp(26px,3.5vw,36px)/1.2 var(--hf);color:var(--gold-d)}
+@media(max-width:860px){.appr .head{grid-template-columns:1fr;gap:8px}.tools{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.tools{grid-template-columns:1fr}}
+</style>
+<section class="appr" id="approach">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="kick">MY APPROACH</div>
+        <h2>Beyond the Reading: From Insight to Transformation</h2>
+      </div>
+      <div>
+        <p>Understanding yourself is powerful. Learning how to work with that understanding can be transformative. My approach bridges energetic wisdom and practical personal development. Together, we explore the insights most relevant to your lived experiences, goals and current season of life, then identify practical ways to apply them.</p>
+        <p>I believe energetic tools should strengthen your relationship with your own inner wisdom, not replace it. Astrology, Human Design and numerology offer reflective perspectives, not fixed definitions of who you are, predictions of your future or instructions for how to live.</p>
+      </div>
+    </div>
+    <div class="tools" id="tools"></div>
+    <p class="motto">Your blueprint is the beginning, not the destination.</p>
+  </div>
+</section>
+
+<!-- ============ WHO ============ -->
+<style>
+.who{background:var(--band);color:#fff}
+.who h2{text-align:center;max-width:18em;margin:0 auto 44px}.who .kick{text-align:center;color:var(--gold-l)}
+.aud{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.au{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:var(--rl);padding:28px 24px}
+.au h3{font-size:25px;color:var(--gold-l)}.au .t{font-family:var(--hf);font-style:italic;font-size:20px;line-height:1.3;margin-bottom:12px}.au p{font-size:15px;opacity:.9;margin:0}
+.who blockquote{margin:56px auto 0;max-width:24em;text-align:center;font:italic 400 clamp(28px,4vw,42px)/1.2 var(--hf)}
+@media(max-width:960px){.aud{grid-template-columns:1fr 1fr}}@media(max-width:560px){.aud{grid-template-columns:1fr}}
+</style>
+<section class="who" id="who">
+  <div class="wrap">
+    <div class="kick">WHO I SUPPORT</div>
+    <h2>Supporting You Through Every Stage of Becoming</h2>
+    <div class="aud" id="aud"></div>
+    <blockquote>“What if we learned to understand ourselves before we learned to question ourselves?”</blockquote>
+  </div>
+</section>
+
+<!-- ============ OFFERINGS ============ -->
+<style>
+.off .head{text-align:center;max-width:680px;margin:0 auto 48px}.off .head p{color:var(--soft)}
+.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
+.offer{background:var(--card);border:1px solid var(--line);border-radius:var(--rl);overflow:hidden;display:flex;flex-direction:column}
+.offer .top{padding:30px 28px 22px;background:linear-gradient(160deg,rgba(122,154,142,.16),transparent)}
+.offer .ico{font-size:28px;color:var(--gold-d);margin-bottom:8px}
+.offer h3{margin-bottom:4px}
+.price{font-weight:700;color:var(--sage-d)}:root[data-theme=dark] .price{color:var(--sage-l)}
+.price b{font:600 34px var(--hf);color:var(--ink)}
+.offer .top p{color:var(--soft);font-size:16px;margin:12px 0 0}
+.offer details{border-top:1px solid var(--line)}
+.offer summary{list-style:none;padding:16px 28px;min-height:52px;font-weight:700;font-size:15px;display:flex;justify-content:space-between;color:var(--sage-d)}
+:root[data-theme=dark] .offer summary{color:var(--sage-l)}
+.offer summary::-webkit-details-marker{display:none}.offer summary::after{content:"Show details +"}.offer details[open] summary::after{content:"Hide −"}
+.offer summary span{display:none}
+.opts{padding:0 28px 8px}
+.opt{padding:14px 0;border-top:1px dashed var(--line)}.opt:first-child{border-top:0}
+.opt .row{display:flex;justify-content:space-between;gap:12px;font-weight:700}.opt .row b{color:var(--gold-d);white-space:nowrap}
+.opt .tl{font-family:var(--hf);font-style:italic;font-size:18px;color:var(--soft)}
+.book{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:15px;color:var(--gold-d)}
+.opt p{font-size:15px;color:var(--soft);margin:4px 0 0}
+.incl{font-size:14px;background:var(--bg2);border-radius:var(--r);padding:12px 14px;margin:6px 0 14px;color:var(--soft)}
+.ptable{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 14px}
+.ptable th,.ptable td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.ptable th{font-size:12px;color:var(--soft)}.ptable td.p{white-space:nowrap;font-weight:700}
+.offer .cta{display:flex;flex-direction:column;gap:10px;padding:8px 28px 28px;margin-top:auto}
+.offer .cta .btn{width:100%}
+@media(max-width:1000px){.offers{grid-template-columns:1fr;max-width:640px;margin-inline:auto}}
+</style>
+<section class="off" id="offerings">
+  <div class="wrap">
+    <div class="head">
+      <div class="kick">OFFERINGS</div>
+      <h2>Your Journey. Your Starting Point.</h2>
+      <p>Whether you're curious about your energetic nature or ready for a deeper journey of personal development, there are different ways to begin. Choose the level of support that meets you where you are.</p>
+    </div>
+    <div class="offers">
+
+      <article class="offer">
+        <div class="top"><div class="ico" aria-hidden="true">☾</div><h3>Astrology Readings</h3><div class="price">Starting at <b>$175</b></div>
+          <p>Explore yourself, a specific area of life or a meaningful relationship through personalized astrological insight. These 60-minute readings are conversational and responsive to your questions.</p></div>
+        <details><summary><span>Reading options</span></summary>
+          <div class="opts">
+            <div class="opt"><div class="row">Foundational Astrology Reading<b>$175</b></div><div class="tl">Understand your nature. Discover your potential.</div><p>Explore your natal chart to gain perspective on your identity, strengths, emotional needs, recurring patterns and opportunities for personal development. Ideal if you're new to astrology or want to deepen your understanding of your chart.</p><a class="book" data-link="reading-foundational" hidden>Book this reading →</a></div>
+            <div class="opt"><div class="row">Focused Astrology Reading<b>$175</b></div><div class="tl">Gain clarity. Expand your perspective. Navigate life intentionally.</div><p>Focus on a specific question, challenge, opportunity or transition. Common areas include purpose, career, business, personal development and current life cycles. I select the astrological techniques most relevant to your needs.</p><a class="book" data-link="reading-focused" hidden>Book this reading →</a></div>
+            <div class="opt"><div class="row">Relationship Astrology Reading<b>$225</b></div><div class="tl">Understand your differences. Deepen your connection.</div><p>Explore the dynamics between two individuals, including parent and child, romantic partners, family members or business partners. Consider different needs and communication styles, and reflect on more intentional ways of relating.</p><a class="book" data-link="reading-relationship" hidden>Book this reading →</a></div>
+            <div class="incl">Includes: intake questionnaire, up to 60 minutes of personalized guidance and, with consent, a session recording. Key takeaways and reflection prompts may be included. A full written Energetic Blueprint is a separate offering.</div>
+          </div>
+        </details>
+        <!-- When activated: link each reading to its verified Calendly event -->
+        <div class="cta"><a class="btn" href="#connect" data-svc="readings">Inquire About Availability</a></div>
+      </article>
+
+      <article class="offer">
+        <div class="top"><div class="ico" aria-hidden="true">✿</div><h3>Energetic Blueprints</h3><div class="price">Starting at <b>$75</b></div>
+          <p>Your personalized reference guide for self-discovery and intentional development. I integrate astrology, Human Design and numerology to offer multiple perspectives on your nature, strengths, needs, tendencies and opportunities for growth, with practical recommendations and reflection prompts to revisit at your own pace.</p></div>
+        <details><summary><span>Blueprint options</span></summary>
+          <div class="opts">
+            <table class="ptable stack">
+              <thead><tr><th>Blueprint</th><th>What we explore</th><th>Report</th><th>+ Insight</th></tr></thead>
+              <tbody id="bpRows"></tbody>
+            </table>
+            <div class="opt"><div class="row">Self-guided: Standalone Blueprint</div><p>Receive a personalized digital report to explore independently. Ideal if you prefer to learn at your own pace or want an accessible entry point without a live session. Target delivery: 3–5 business days after receipt of complete intake information.</p></div>
+            <div class="opt"><div class="row">Guided: Blueprint &amp; Insight Session</div><p>Receive your report plus a private, up-to-60-minute session. Explore the insights most meaningful to you, ask questions and discuss practical ways to apply what you learn. A session recording is available with consent.</p></div>
+            <div class="opt"><div class="row">Guided transformation: Blueprint &amp; Coaching Journey</div><p>Use your blueprint as a foundation for personalized coaching, goal-setting, practical application, accountability and continued development. New coaching journey clients receive a blueprint as part of their package. If you already have a suitable report, you do not need to purchase it again.</p></div>
+          </div>
+        </details>
+        <!-- When activated: standalone → verified PayPal links; guided → paid Calendly events -->
+        <div class="cta">
+          <a class="btn" href="#connect" data-svc="blueprint">Inquire About a Blueprint</a>
+          <a class="btn ghost" href="#connect" data-svc="guided">Inquire About a Blueprint &amp; Insight Session</a>
+        </div>
+      </article>
+
+      <article class="offer">
+        <div class="top"><div class="ico" aria-hidden="true">★</div><h3>Energetic Coaching</h3><div class="price">Starting at <b>$175</b></div>
+          <p>Move beyond awareness through personalized support, practical strategies, accountability and continued development. Coaching is collaborative: I meet you where you are and help you explore, practice and refine approaches that reflect your goals.</p></div>
+        <details><summary><span>Coaching options</span></summary>
+          <div class="opts">
+            <div class="opt"><div class="row">Individual Coaching Session<b>$175</b></div><p>A focused 60-minute session for a specific goal, decision, pattern, transition or challenge. An Energetic Blueprint is optional. Ideal for new or returning clients seeking targeted guidance.</p><a class="book" data-link="coaching-session" hidden>Book a session →</a></div>
+            <div class="opt"><div class="row">Structured Coaching Journeys</div><p>If you're seeking meaningful transformation, a structured journey provides space to explore patterns, apply insights, reflect on progress and continue developing between sessions. Both journeys include personalized coaching goals, practical tools, reflection exercises, structured digital check-ins and progress reviews.</p></div>
+            <table class="ptable stack">
+              <thead><tr><th>Journey</th><th>Returning client with blueprint</th><th>New client</th><th>New business client</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Focused Evolution</strong><br>3 sessions · 4–6 weeks</td><td class="p">$500</td><td class="p">$575</td><td class="p">$625</td></tr>
+                <tr><td><strong>Transformational Evolution</strong><br>6 sessions · ~12 weeks</td><td class="p">$975</td><td class="p">$1,050</td><td class="p">$1,100</td></tr>
+              </tbody>
+            </table>
+            <div class="opt"><p><strong>Focused Evolution Journey:</strong> three 60-minute sessions, typically over 4–6 weeks. Work toward one primary goal, explore relevant patterns and build practical strategies.</p></div>
+            <div class="opt"><p><strong>Transformational Evolution Journey:</strong> six 60-minute sessions, typically over about 12 weeks. Explore interconnected patterns, refine strategies, integrate learning and sustain accountability.</p></div>
+            <div class="incl">Payment plans are available for both journeys. Coaching journeys begin with a short application; a brief consultation may be arranged if needed. Existing clients may inquire about extensions.</div>
+          </div>
+        </details>
+        <div class="cta">
+          <a class="btn" href="#connect" data-svc="coaching">Inquire About Coaching</a>
+          <a class="btn ghost" href="#connect" data-svc="journey" data-link="journey-application">Apply for a Coaching Journey</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLIENT EXPERIENCES ============ -->
+<style>
+.exp{background:var(--bg2)}
+.exp .head{text-align:center;max-width:680px;margin:0 auto 44px}.exp .head p{color:var(--soft)}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.q{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--rl);padding:30px 28px;display:flex;flex-direction:column}
+.q .stars{color:var(--gold);letter-spacing:3px;margin-bottom:14px}
+.q blockquote{margin:0 0 22px;font:italic 400 22px/1.35 var(--hf)}
+.q figcaption{margin-top:auto;display:flex;align-items:center;gap:12px;font-size:15px}
+.q .av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--sage-d);color:#fff;font:600 18px var(--hf);flex:none}
+.q b{display:block}.q span{color:var(--soft);font-size:14px}
+@media(max-width:900px){.quotes{grid-template-columns:1fr;max-width:600px;margin-inline:auto}}
+</style>
+<section class="exp" id="experiences">
+  <div class="wrap">
+    <div class="head">
+      <div class="kick">CLIENT EXPERIENCES</div>
+      <h2>What Clients Are Saying</h2>
+      <p>Every journey is unique. One of the greatest privileges of my work is witnessing people discover new perspectives, recognize their gifts and develop a deeper relationship with themselves.</p>
+    </div>
+    <div class="quotes">
+      <figure class="q"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>“Working with Jasmine was truly life-changing. She helped me see myself in a completely new light and gave me the tools to keep growing on my own.”</blockquote>
+        <figcaption><div class="av" aria-hidden="true">A</div><div><b>Ashley M.</b><span>Life Coaching Client</span></div></figcaption></figure>
+      <figure class="q"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>“My astrology reading was incredibly accurate and insightful. There's a real gift for translating cosmic energy into practical guidance that you can actually use.”</blockquote>
+        <figcaption><div class="av" aria-hidden="true">M</div><div><b>Marcus T.</b><span>Astrology Client</span></div></figcaption></figure>
+      <figure class="q"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>“The hypnotherapy session helped me release years of anxiety I didn't even realize I was carrying. I felt lighter and more at peace than I have in years.”</blockquote>
+        <figcaption><div class="av" aria-hidden="true">J</div><div><b>Jasmine L.</b><span>Hypnotherapy Client</span></div></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<style>
+.faq{background:var(--bg)}
+.faq .wrap{display:grid;grid-template-columns:.7fr 1.3fr;gap:48px;align-items:start}
+.faq .acc{margin-top:10px}.faq .acc .body{color:var(--soft)}.faq .acc .body p{margin:0}
+@media(max-width:860px){.faq .wrap{grid-template-columns:1fr;gap:12px}}
+</style>
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div><div class="kick">FAQS</div><h2>Frequently Asked Questions</h2></div>
+    <div id="faqList"></div>
+  </div>
+</section>
+
+<!-- ============ CONNECT ============ -->
+<style>
+.con{background:var(--sage-d);color:#fff}
+.con .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.con .kick{color:var(--gold-l)}.con p{opacity:.95}
+.con .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 10px}.con .btn.ghost{color:#fff;border-color:var(--gold-l)}
+.con .disc-note{font-size:15px;opacity:.85}
+.con .sign{font:italic 500 28px var(--hf);color:var(--gold-l)}
+form{background:var(--card);color:var(--ink);border-radius:var(--rl);padding:32px;display:grid;gap:16px;box-shadow:0 8px 40px rgba(0,0,0,.15)}
+form h3{margin:0}form .note{font-size:15px;color:var(--soft);margin:0}
+label{display:grid;gap:6px;font-weight:700;font-size:14px}
+input,select,textarea{font:16px var(--bf);padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}legend{font-weight:700;font-size:14px;margin-bottom:6px}
+.radios{display:flex;flex-wrap:wrap;gap:8px}.radios label{display:flex;align-items:center;gap:8px;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:8px 16px;min-height:44px;cursor:pointer}
+.radios input{width:auto;min-height:0;accent-color:var(--sage-d)}
+.privacy{font-size:13px;color:var(--soft);margin:0}
+.thanks{display:none;text-align:center;padding:24px 8px}.thanks h3{color:var(--sage-d)}
+form.sent>*:not(.thanks){display:none}form.sent .thanks{display:block}
+@media(max-width:860px){.con .wrap{grid-template-columns:1fr;gap:32px}form{padding:24px}}
+</style>
+<section class="con" id="connect">
+  <div class="wrap">
+    <div>
+      <div class="kick">CONNECT</div>
+      <h2>Who Are You Becoming?</h2>
+      <p>You don't need to have everything figured out to begin. Wherever you find yourself on your journey, there is an opportunity to deepen your understanding, honor your individuality and explore what's possible.</p>
+      <p>My intention is to support you in developing the awareness, confidence and tools to navigate your life more authentically and intentionally. You have the capacity to consciously participate in your own evolution.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://calendly.com/theselfhealingsis/discovery-alignment-call" target="_blank" rel="noopener">Book a Free Discovery Call</a>
+        <a class="btn ghost" href="#inquiry">Send an Inquiry</a>
+      </div>
+      <p class="disc-note">A complimentary 15-minute call to share what you're looking for and explore which offering is the right fit.</p>
+      <p class="sign">With JOY, Jasmine</p>
+      <p>Follow along on Instagram: <a href="https://www.instagram.com/yourcoachjas/" target="_blank" rel="noopener" style="color:var(--gold-l);font-weight:700">@yourcoachjas</a></p>
+    </div>
+
+    <!-- Netlify Forms: submissions appear in the Netlify dashboard → Forms. No birth data or sensitive intake here. -->
+    <form id="inquiry" name="inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="inquiry">
+      <p hidden><label>Leave blank <input name="bot-field"></label></p>
+      <h3>Inquire About Availability</h3>
+      <p class="note">Thank you for your interest in working together. Share a little about what you're looking for, and I'll connect with you regarding availability and next steps.</p>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      <label>Service of interest
+        <select name="service" id="svc">
+          <option value="readings">Astrology reading</option>
+          <option value="blueprint">Energetic Blueprint</option>
+          <option value="guided">Blueprint &amp; Insight Session</option>
+          <option value="coaching">Standalone coaching session</option>
+          <option value="journey">Coaching journey</option>
+          <option value="unsure" selected>Not sure yet</option>
+        </select>
+      </label>
+      <fieldset>
+        <legend>Seeking support for</legend>
+        <div class="radios">
+          <label><input type="radio" name="for" value="self" checked> Myself</label>
+          <label><input type="radio" name="for" value="child"> My child</label>
+          <label><input type="radio" name="for" value="other"> Someone else</label>
+        </div>
+      </fieldset>
+      <label>A short note (optional)<textarea name="note" placeholder="What brings you here right now?"></textarea></label>
+      <p class="privacy">Please don't include birth details, medical information or other sensitive information here — we'll gather anything needed later, privately.</p>
+      <button class="btn" type="submit">Send Inquiry</button>
+      <div class="thanks" role="status" aria-live="polite"><h3>Thank you for reaching out!</h3><p id="thanksMsg">I'll review your inquiry and be in touch regarding next steps.</p></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<style>
+footer{background:#1f2a26;color:#cfd8d4;padding:48px 0 28px;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer .name{font:500 26px var(--hf);color:#fff}footer .tag{color:var(--gold-l);font-family:var(--hf);font-size:18px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}footer a{text-decoration:none}footer a:hover{color:var(--gold-l)}
+footer .ig{display:inline-flex;align-items:center;gap:8px;margin-top:16px;min-height:44px;color:#fff;font-weight:600}
+footer h4{margin:0 0 10px;color:#fff;font-size:14px}
+footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:13px;opacity:.8}
+@media(max-width:700px){footer .wrap{grid-template-columns:1fr}}
+</style>
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="name">The Self-Healing Sis — Coach Jasmine</div>
+      <div class="tag">Awareness · Alignment · Evolution</div>
+      <a class="ig" href="https://www.instagram.com/yourcoachjas/" target="_blank" rel="noopener" aria-label="Instagram @yourcoachjas"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@yourcoachjas</a>
+      <!-- Add verified business email here once confirmed (no placeholders on live site) -->
+    </div>
+    <div><h4>Explore</h4><ul><li><a href="#about">About</a></li><li><a href="#approach">My Approach</a></li><li><a href="#who">Who I Support</a></li><li><a href="#faq">FAQs</a></li></ul></div>
+    <div><h4>Offerings</h4><ul><li><a href="#offerings">Astrology Readings</a></li><li><a href="#offerings">Energetic Blueprints</a></li><li><a href="#offerings">Energetic Coaching</a></li><li><a href="#connect">Inquire</a></li></ul></div>
+    <!-- Add Privacy notice / Terms links when ready -->
+    <p class="legal">© <span id="yr">2026</span> The Self-Healing Sis. Services support education, self-reflection and personal development; they are not therapy, medical care or crisis support.</p>
+  </div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+
+const tools=[
+ ['Astrology','The foundation: explore identity, motivations, strengths, needs, patterns and life cycles.'],
+ ['Human Design','Explore energy-related perspectives, decision-making and conditioning.'],
+ ['Numerology','Explore symbolic themes, personal cycles and possibilities for growth.'],
+ ['Transformative Coaching','Dialogue, reflection, practical strategies, accountability and action.'],
+ ['Integrative Hypnosis','Guided exploration of subconscious beliefs and habitual patterns, when appropriate.'],
+ ['Mind-Body Practices','Breathwork, visualization, mental rehearsal and reflective practices.']];
+document.getElementById('tools').innerHTML=tools.map((t,i)=>`<div class="tool${i?'':' lead'}"><div class="n">${i?'Supporting tool':'The foundation'}</div><h3>${esc(t[0])}</h3><p>${esc(t[1])}</p></div>`).join('');
+
+const aud=[
+ ['Youth & Young Adults','Discover who you are before the world tells you who you should be.','Explore identity, confidence, emotional awareness, self-trust and navigating expectations.'],
+ ['Parents & Families','Understand yourself. Understand your child. Parent with intention.','Explore needs, communication and approaches that honor individuality.'],
+ ['Individuals','Understand your nature. Transform your patterns. Expand your potential.','Navigate transitions, challenges, personal growth and purpose.'],
+ ['Entrepreneurs & Business Owners','Build in alignment with who you are and who you\'re becoming.','Explore strengths, leadership, direction and the relationship with your business.']];
+document.getElementById('aud').innerHTML=aud.map(a=>`<article class="au"><h3>${esc(a[0])}</h3><div class="t">${esc(a[1])}</div><p>${esc(a[2])}</p></article>`).join('');
+
+/* ===== BOOKING & PAYMENT LINKS =====
+   Paste each verified URL when that offering opens. Empty = stays "Inquire".
+   Calendly: event link, e.g. https://calendly.com/<your-handle>/<event>
+   PayPal: payment link, e.g. https://www.paypal.com/ncp/payment/<id> */
+const LINKS={
+ 'reading-foundational':'https://calendly.com/theselfhealingsis/foundational-astrology-reading',   // Calendly, $175 (combined "Personalized Astrology Reading" event)
+ 'reading-focused':'https://calendly.com/theselfhealingsis/foundational-astrology-reading',        // Calendly, $175 (same combined "Personalized Astrology Reading" event)
+ 'reading-relationship':'https://calendly.com/theselfhealingsis/relationship-astrology-reading',   // Calendly, $225
+ 'blueprint-personal':'https://calendly.com/theselfhealingsis/energetic-blueprint-self-guided-report', // Calendly order + PayPal, $75 (buyer picks type)
+ 'blueprint-youth':'https://calendly.com/theselfhealingsis/energetic-blueprint-self-guided-report',    // Calendly order + PayPal, $75
+ 'blueprint-parent':'https://calendly.com/theselfhealingsis/energetic-blueprint-self-guided-report',   // Calendly order + PayPal, $75
+ 'blueprint-business':'https://calendly.com/theselfhealingsis/business-blueprint-self-guided-report', // Calendly order + PayPal, $125
+ 'insight-personal':'https://calendly.com/theselfhealingsis/personal-blueprint-insight-session',   // Calendly, $225
+ 'insight-youth':'https://calendly.com/theselfhealingsis/youth-blueprint-insight-session',         // Calendly, $225
+ 'insight-parent':'https://calendly.com/theselfhealingsis/parent-insight-blueprint-insight-session', // Calendly, $225
+ 'insight-business':'https://calendly.com/theselfhealingsis/business-blueprint-insight-session',   // Calendly, $275
+ 'coaching-session':'https://calendly.com/theselfhealingsis/individual-coaching-session',          // Calendly, $175
+ 'journey-application':''    // application form link (not set up yet) — journeys stay "Apply/Inquire" via the contact form
+};
+const cell=(price,key,verb)=>esc(price)+(LINKS[key]?`<br><a class="book" href="${esc(LINKS[key])}" target="_blank" rel="noopener">${verb}</a>`:'');
+const bp=[
+ ['Personal','Identity, strengths, emotional needs and personal development.','$75','$225'],
+ ['Youth','Confidence, identity, motivation, learning and authentic expression.','$75','$225'],
+ ['Parent Insight','Your child\'s nature, needs, communication and ways to support their individuality.','$75','$225'],
+ ['Business','Purpose, leadership, work style, natural strengths and relationship with business.','$125','$275']];
+document.getElementById('bpRows').innerHTML=bp.map(b=>`<tr><td><strong>${esc(b[0])}</strong></td><td>${esc(b[1])}</td><td class="p">${cell(b[2],'blueprint-'+b[0].split(' ')[0].toLowerCase(),'Buy')}</td><td class="p">${cell(b[3],'insight-'+b[0].split(' ')[0].toLowerCase(),'Book')}</td></tr>`).join('');
+
+const faqs=[
+ ['Do I need to understand astrology, Human Design or numerology?','No. I meet you where you are and explain the insights in accessible language.'],
+ ['Which offering is right for me?','Choose a reading for guided astrological insight; a Blueprint for a personalized written resource; a Blueprint & Insight session for help interpreting it; or coaching for practical application and continued development. If unsure, reach out.'],
+ ['What if I don\'t know my exact birth time?','Let me know. We can discuss what information is available and which parts of an assessment can be explored responsibly.'],
+ ['Do you work with children?','Yes. I specialize in youth, young adults and parents. Work with minors is arranged with parent/guardian consent, age-appropriate participation and agreed confidentiality boundaries.'],
+ ['How long are sessions?','Up to 60 minutes. More complex topics can be continued in a follow-up session.'],
+ ['Do I need a Blueprint before coaching?','No for standalone sessions. New coaching journey clients receive one as part of their package; existing suitable reports can be reused.'],
+ ['Do you offer payment plans?','Yes, installment options are available for both coaching journeys.'],
+ ['Is coaching therapy or medical care?','No. My services support education, self-reflection and personal development, not diagnosis, treatment or crisis support.'],
+ ['How do I book?','I\'m currently maintaining limited availability. Submit an inquiry and I\'ll let you know the next steps. Structured journeys begin with an application.']];
+document.getElementById('faqList').innerHTML=faqs.map(f=>`<details class="acc"><summary>${esc(f[0])}</summary><div class="body"><p>${esc(f[1])}</p></div></details>`).join('');
+
+document.querySelectorAll('[data-link]').forEach(a=>{const u=LINKS[a.dataset.link];if(!u)return;a.href=u;a.target='_blank';a.rel='noopener';a.hidden=false;a.removeAttribute('data-svc');if(a.dataset.link==='journey-application')a.textContent='Apply for a Coaching Journey →'});
+
+/* mobile menu */
+const mb=document.getElementById('menuBtn'),nl=document.getElementById('navList');
+mb.addEventListener('click',()=>{const o=nl.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+nl.addEventListener('click',e=>{if(e.target.tagName==='A'){nl.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+
+/* offering buttons pre-select the service in the form */
+const svc=document.getElementById('svc');
+document.querySelectorAll('[data-svc]').forEach(a=>a.addEventListener('click',()=>{svc.value=a.dataset.svc}));
+
+/* Netlify AJAX form submit */
+const f=document.getElementById('inquiry');
+f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  try{
+    const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()});
+    if(!r.ok)throw 0;
+  }catch(err){
+    document.getElementById('thanksMsg').textContent='Preview only: this form starts sending inquiries once the page is deployed on Netlify.';
+  }
+  f.classList.add('sent');
+});
+
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
