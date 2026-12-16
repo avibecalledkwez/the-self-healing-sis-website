@@ -617,7 +617,8 @@ f.addEventListener('submit',async e=>{
   const btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Sending…';
   try{
     const r=await fetch('https://formsubmit.co/ajax/theselfhealingsis@gmail.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});
-    if(!r.ok)throw 0;
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok||String(j.success)!=='true')throw 0;
     f.classList.add('sent');
   }catch(err){
     btn.disabled=false;btn.textContent='Send Inquiry';
