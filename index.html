@@ -409,7 +409,7 @@ summary{cursor:pointer}
 <style>
 .faq{background:var(--bg)}
 .faq .wrap{display:grid;grid-template-columns:.7fr 1.3fr;gap:48px;align-items:start}
-.faq .acc{margin-top:10px}.faq .acc .body{color:var(--soft)}.faq .acc .body p{margin:0}
+.faq .acc{margin-top:10px}.faq .acc .body{color:var(--soft)}.faq .acc .body p{margin:0 0 .8em}.faq .acc .body p:last-child{margin:0}.faq .acc .body ul{margin:0 0 .8em;padding-left:1.2em}.faq .acc .body li{margin-bottom:.4em}.faq .acc .body a{color:var(--sage-d);font-weight:700}
 @media(max-width:860px){.faq .wrap{grid-template-columns:1fr;gap:12px}}
 </style>
 <section class="faq" id="faq">
@@ -565,17 +565,37 @@ const bp=[
  ['Business','Purpose, leadership, work style, natural strengths and relationship with business.','$125','$275']];
 document.getElementById('bpRows').innerHTML=bp.map(b=>`<tr><td><strong>${esc(b[0])}</strong></td><td>${esc(b[1])}</td><td class="p">${cell(b[2],'blueprint-'+b[0].split(' ')[0].toLowerCase(),'Buy')}</td><td class="p">${cell(b[3],'insight-'+b[0].split(' ')[0].toLowerCase(),'Book')}</td></tr>`).join('');
 
+/* FAQ answers are trusted, hand-written HTML (links and lists) */
 const faqs=[
- ['Do I need to understand astrology, Human Design or numerology?','No. I meet you where you are and explain the insights in accessible language.'],
- ['Which offering is right for me?','Choose a reading for guided astrological insight; a Blueprint for a personalized written resource; a Blueprint & Insight session for help interpreting it; or coaching for practical application and continued development. If unsure, reach out.'],
- ['What if I don\'t know my exact birth time?','Let me know. We can discuss what information is available and which parts of an assessment can be explored responsibly.'],
- ['Do you work with children?','Yes. I specialize in youth, young adults and parents. Work with minors is arranged with parent/guardian consent, age-appropriate participation and agreed confidentiality boundaries.'],
- ['How long are sessions?','Up to 60 minutes. More complex topics can be continued in a follow-up session.'],
- ['Do I need a Blueprint before coaching?','No for standalone sessions. New coaching journey clients receive one as part of their package; existing suitable reports can be reused.'],
- ['Do you offer payment plans?','Yes, installment options are available for both coaching journeys.'],
- ['Is coaching therapy or medical care?','No. My services support education, self-reflection and personal development, not diagnosis, treatment or crisis support.'],
- ['How do I book?','I\'m currently maintaining limited availability. Submit an inquiry and I\'ll let you know the next steps. Structured journeys begin with an application.']];
-document.getElementById('faqList').innerHTML=faqs.map(f=>`<details class="acc"><summary>${esc(f[0])}</summary><div class="body"><p>${esc(f[1])}</p></div></details>`).join('');
+ ['Which offering is right for me?',`<p>It depends on where you are in your journey and the level of support you're seeking.</p>
+<ul>
+<li><strong>Astrology Readings:</strong> Ideal if you're looking for deeper insight into yourself, a particular area of your life, a relationship or a season of change.</li>
+<li><strong>Energetic Blueprints:</strong> Ideal if you want a comprehensive, personalized resource to better understand your unique nature and explore at your own pace.</li>
+<li><strong>Blueprint &amp; Insight Sessions:</strong> Ideal if you want both a personalized resource and my guidance in understanding and applying its insights to your life.</li>
+<li><strong>Energetic Coaching:</strong> Ideal if you're ready to move beyond understanding and actively work toward personal growth, shifting patterns, developing new skills and creating meaningful change.</li>
+</ul>
+<p>You don't need to have it all figured out before reaching out. If you're unsure where to begin, I invite you to schedule a complimentary <a href="https://calendly.com/theselfhealingsis/discovery-alignment-call" target="_blank" rel="noopener">Discovery &amp; Alignment Call</a> so we can explore what feels most supportive for you.</p>`],
+ ['How do I book?',`<p>There are two ways to get started:</p>
+<p><strong>Know which offering you're interested in?</strong> <a href="#inquiry">Submit an inquiry</a> through my website, and I'll follow up with availability and the next steps for scheduling or purchasing your selected offering.</p>
+<p>You can also book directly using the <a href="#offerings">Book buttons</a> on each offering.</p>
+<p><strong>Not sure where to begin?</strong> Schedule a complimentary 15-minute <a href="https://calendly.com/theselfhealingsis/discovery-alignment-call" target="_blank" rel="noopener">Discovery &amp; Alignment Call</a>. We'll explore what you're looking for, discuss your goals and determine which offering may best support your journey.</p>
+<p>For structured coaching journeys, we'll begin with a brief application to ensure that the experience aligns with your needs, goals and readiness for continued development.</p>
+<p>As I transition back from maternity leave, I am intentionally maintaining limited availability to ensure I can provide meaningful, personalized support to each client.</p>`],
+ ['Do I need to understand astrology, Human Design or numerology?',`<p>Not at all! Whether you're completely new to these tools or have been exploring them for years, I'll meet you where you are. My intention is to make these insights accessible, relatable and practical so you can meaningfully apply them to your life.</p>`],
+ ["What if I don't know my exact birth time?",`<p>That's okay! While an accurate birth time allows for a more detailed energetic assessment, there are still meaningful insights we can explore without one. Let me know what information you have, and we'll determine the best approach together.</p>`],
+ ['Do you work with children?',`<p>Absolutely! Supporting youth, young adults and parents is one of my greatest passions. I help young people better understand their unique nature, recognize their strengths, build confidence and develop self-trust.</p>
+<p>I also support parents in gaining a deeper understanding of themselves and their children, creating space for more intentional parenting, communication and connection. All work with minors is age-appropriate and arranged with parent or guardian consent.</p>`],
+ ['How long are sessions?',`<p>Individual readings, insight sessions and coaching sessions are up to 60 minutes. Complimentary Discovery &amp; Alignment Calls are 15 minutes.</p>
+<p>I value intentional, focused conversations that allow space for reflection, meaningful dialogue and integration without creating unnecessary information overload.</p>`],
+ ['Do I need an Energetic Blueprint before starting coaching?',`<p>No. You can book an individual coaching session without purchasing an Energetic Blueprint.</p>
+<p>However, a Blueprint is included in the coaching journeys for new clients who have not already received one. It provides a personalized foundation for our work together, allowing us to spend more time applying your insights and supporting your development.</p>`],
+ ['Do you offer payment plans?',`<p>Yes! Payment plans are available for both the Focused Evolution Journey and the Transformational Evolution Journey. I believe meaningful personal development should be accessible, and installment options allow for greater flexibility.</p>`],
+ ['Is coaching the same as therapy?',`<p>No. My work centers on self-discovery, energetic awareness, personal development and intentional transformation. While our work may involve exploring emotions, beliefs and recurring patterns, coaching is not a substitute for licensed mental health care, medical treatment or crisis support.</p>`],
+ ['Will astrology tell me what is going to happen in my life?',`<p>I approach astrology as a tool for self-awareness, intentional living and understanding the themes and possibilities within different seasons of life, rather than as a system that determines your future.</p>
+<p>Your energetic blueprint offers insight into your unique nature, but it does not define or limit you. You have the agency to make choices, develop your gifts and consciously participate in your own evolution.</p>`],
+ ['What makes energetic coaching different from traditional coaching?',`<p>My approach integrates traditional coaching practices with astrology, Human Design, numerology and other transformative tools to create a highly personalized experience.</p>
+<p>Rather than applying a one-size-fits-all approach, we explore your unique nature, strengths, needs and patterns to develop strategies that align with who you are. Together, we move from awareness to practical application, accountability and continued development.</p>`]];
+document.getElementById('faqList').innerHTML=faqs.map(f=>`<details class="acc"><summary>${esc(f[0])}</summary><div class="body">${f[1]}</div></details>`).join('');
 
 document.querySelectorAll('[data-link]').forEach(a=>{const u=LINKS[a.dataset.link];if(!u)return;a.href=u;a.target='_blank';a.rel='noopener';a.hidden=false;a.removeAttribute('data-svc');if(a.dataset.link==='journey-application')a.textContent='Apply for a Coaching Journey →'});
 
