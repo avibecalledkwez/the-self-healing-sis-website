@@ -456,10 +456,11 @@ form.sent>*:not(.thanks){display:none}form.sent .thanks{display:block}
       <p>Follow along on Instagram: <a href="https://www.instagram.com/yourcoachjas/" target="_blank" rel="noopener" style="color:var(--gold-l);font-weight:700">@yourcoachjas</a></p>
     </div>
 
-    <!-- Netlify Forms: submissions appear in the Netlify dashboard → Forms. No birth data or sensitive intake here. -->
-    <form id="inquiry" name="inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-      <input type="hidden" name="form-name" value="inquiry">
-      <p hidden><label>Leave blank <input name="bot-field"></label></p>
+    <!-- Inquiries are emailed to theselfhealingsis@gmail.com via FormSubmit (formsubmit.co). No birth data or sensitive intake here. -->
+    <form id="inquiry" name="inquiry" method="POST" action="https://formsubmit.co/theselfhealingsis@gmail.com">
+      <input type="hidden" name="_subject" value="New website inquiry – The Self-Healing Sis">
+      <input type="hidden" name="_template" value="table">
+      <p hidden><label>Leave blank <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
       <h3>Inquire About Availability</h3>
       <p class="note">Thank you for your interest in working together. Share a little about what you're looking for, and I'll connect with you regarding availability and next steps.</p>
       <label>Name<input name="name" autocomplete="name" required></label>
@@ -485,6 +486,7 @@ form.sent>*:not(.thanks){display:none}form.sent .thanks{display:block}
       <label>A short note (optional)<textarea name="note" placeholder="What brings you here right now?"></textarea></label>
       <p class="privacy">Please don't include birth details, medical information or other sensitive information here — we'll gather anything needed later, privately.</p>
       <button class="btn" type="submit">Send Inquiry</button>
+      <p id="formErr" class="privacy" role="alert" style="color:#a8473a"></p>
       <div class="thanks" role="status" aria-live="polite"><h3>Thank you for reaching out!</h3><p id="thanksMsg">I'll review your inquiry and be in touch regarding next steps.</p></div>
     </form>
   </div>
@@ -608,17 +610,19 @@ nl.addEventListener('click',e=>{if(e.target.tagName==='A'){nl.classList.remove('
 const svc=document.getElementById('svc');
 document.querySelectorAll('[data-svc]').forEach(a=>a.addEventListener('click',()=>{svc.value=a.dataset.svc}));
 
-/* Netlify AJAX form submit */
-const f=document.getElementById('inquiry');
+/* Send inquiry to email via FormSubmit */
+const f=document.getElementById('inquiry');const alertBox=document.getElementById('formErr');
 f.addEventListener('submit',async e=>{
   e.preventDefault();
+  const btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Sending…';
   try{
-    const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()});
+    const r=await fetch('https://formsubmit.co/ajax/theselfhealingsis@gmail.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});
     if(!r.ok)throw 0;
+    f.classList.add('sent');
   }catch(err){
-    document.getElementById('thanksMsg').textContent='Preview only: this form starts sending inquiries once the page is deployed on Netlify.';
+    btn.disabled=false;btn.textContent='Send Inquiry';
+    alertBox.textContent='Something went wrong sending your inquiry. Please try again, or email theselfhealingsis@gmail.com directly.';
   }
-  f.classList.add('sent');
 });
 
 document.getElementById('yr').textContent=new Date().getFullYear();
